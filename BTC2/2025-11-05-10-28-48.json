@@ -1,0 +1,11 @@
+[
+    {
+        "loai": "tien",
+        "ma_giao_dich": "GD001",
+        "ngay": "05/11/2025",
+        "don_gia": 7400000.0,
+        "so_luong": 2.0,
+        "loai_tien": "USD",
+        "ty_gia": 1.0
+    }
+]
